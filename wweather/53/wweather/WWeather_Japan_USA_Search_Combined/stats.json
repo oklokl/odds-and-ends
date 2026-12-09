@@ -1,0 +1,20 @@
+{
+  "official_rows": 124531,
+  "postal_codes": 120725,
+  "rows": 120882,
+  "shared_postal_codes": 134,
+  "coordinate_counts": {
+    "geonames_postal": 120145,
+    "municipality_representative": 734,
+    "unavailable": 3
+  },
+  "reasons": {
+    "geonames_postal:postal_match": 120145,
+    "municipality_representative:shared_postal_code": 288,
+    "municipality_representative:no_geonames_coordinate": 435,
+    "municipality_representative:conflicting_geonames_coordinates": 11,
+    "unavailable:shared_postal_code": 3
+  },
+  "leading_zero_codes": 14081,
+  "geonames_only_codes": 22287
+}
