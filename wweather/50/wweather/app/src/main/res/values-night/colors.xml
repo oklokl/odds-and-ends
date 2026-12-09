@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 예보 화면 전용 다크 모드 토큰 -->
+    <color name="forecast_bg_screen">#0F172A</color>
+    <color name="forecast_bg_card">#1E293B</color>
+    <color name="forecast_bg_subtle">#273449</color>
+    <color name="forecast_border_card">#334155</color>
+    <color name="forecast_text_primary">#F8FAFC</color>
+    <color name="forecast_text_secondary">#CBD5E1</color>
+    <color name="forecast_text_muted">#94A3B8</color>
+    <color name="forecast_accent_blue">#38BDF8</color>
+    <color name="forecast_accent_purple">#A78BFA</color>
+    <color name="forecast_accent_amber">#FBBF24</color>
+    <color name="forecast_warning_bg">#451A03</color>
+    <color name="forecast_warning_border">#D97706</color>
+    <color name="forecast_warning_text">#FDE68A</color>
+    <color name="forecast_now_card_bg">#0C4A6E</color>
+    <color name="forecast_now_card_border">#38BDF8</color>
+    <color name="forecast_chart_line">#38BDF8</color>
+    <color name="forecast_chart_line_secondary">#60A5FA</color>
+    <color name="forecast_chart_line_max">#FB923C</color>
+    <color name="forecast_chart_grid">#334155</color>
+
+    <!-- 대기질 화면 전용 색상 토큰 (다크 모드) -->
+    <color name="aq_status_good_blue">#38BDF8</color>
+    <color name="aq_status_moderate_green">#4ADE80</color>
+    <color name="aq_status_yellow">#FACC15</color>
+    <color name="aq_status_orange">#FB923C</color>
+    <color name="aq_status_red">#F87171</color>
+    <color name="aq_status_purple">#C084FC</color>
+    <color name="aq_status_crimson">#FCA5A5</color>
+    <color name="aq_status_dust">#E5B363</color>
+    <color name="aq_status_ozone">#62B5CE</color>
+    <color name="aq_uv_bar_low">#4ADE80</color>
+    <color name="aq_uv_bar_moderate">#FACC15</color>
+    <color name="aq_uv_bar_high">#FB923C</color>
+    <color name="aq_uv_bar_very_high">#F87171</color>
+    <color name="aq_uv_bar_extreme">#C084FC</color>
+</resources>
