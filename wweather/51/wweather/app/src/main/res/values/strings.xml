@@ -1,0 +1,359 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">허리 날씨</string>
+
+    <string name="checking_location">위치 확인중…</string>
+    <string name="location_not_found">위치를 가져올 수 없음</string>
+    <string name="gps_off">GPS가 꺼져 있습니다. 켜 주세요.</string>
+
+    <string name="pressure_default">기압: -</string>
+    <string name="pressure_value">기압: %1$s hPa</string>
+    <string name="emoji_description">상태 아이콘</string>
+    <string name="region_value">%1$s 기압</string>
+
+    <string name="weather_default">날씨 확인중…</string>
+    <string name="weather_rain">지금 비 옴</string>
+    <string name="weather_no_rain">지금 비 안옴</string>
+    <string name="weather_unknown">지금 비 확인 불가</string>
+    <string name="weather_precip">지금 강수 있음</string>
+    <string name="weather_rain_check_failed">오늘 강수 확인 불가</string>
+    <string name="api_error">API 오류: %1$s</string>
+    <string name="api_no_data">데이터 없음</string>
+    <string name="api_no_pressure">기압 없음</string>
+    <string name="api_fetch_failed">조회 실패</string>
+    <string name="open_settings">지역 열기</string>
+
+    <string name="feeling_pain">아픔</string>
+    <string name="feeling_ok">안아픔</string>
+    <string name="condition_pain">아픔 · 나쁨</string>
+    <string name="condition_normal">보통 · 정상</string>
+    <string name="condition_good">안아픔 · 좋음</string>
+    <string name="empty" />
+
+    <string name="alert_change">기압 변화 알림</string>
+    <string name="alert_condition">조건부 알림</string>
+    <string name="alert_sensitivity">알림 민감도</string>
+    <string name="save">저장</string>
+    <string name="sensitivity_value">기압 범위: %1$d ~ %2$d hPa</string>
+    <string name="settings_saved">설정이 저장되었습니다</string>
+
+    <string name="temp_label">현재 온도</string>
+    <string name="temp_default">-</string>
+    <string name="wind_dir_label">풍향</string>
+    <string name="wind_speed_label">풍속</string>
+    <string name="humidity_label">습도</string>
+    <string name="wind_legend">풍향 0-N, 90-E, 180-S, 270-W, 360-무풍</string>
+    <string name="value_default">-</string>
+    <string name="save_image">이미지 저장</string>
+    <string name="share_image">공유</string>
+
+    <string name="lang_toggle_button">EN</string>
+    <string name="temp_unit_to_f">화씨 (°F)</string>
+    <string name="temp_unit_to_c">섭씨 (°C)</string>
+
+    <!-- Added for i18n (wind/compass UI & lint cleanup) -->
+    <string name="wind_ui_button">풍향 UI</string>
+    <string name="retry_button">재접속</string>
+    <string name="log_button">로그</string>
+    <string name="status_start">시작</string>
+    <string name="status_in_progress">시도중…</string>
+    <string name="status_success">성공</string>
+    <string name="status_cache">캐시</string>
+    <string name="status_fail">실패</string>
+    <string name="current_time_default">현재 시간: -</string>
+    <string name="current_time_value">현재 시간: %1$s</string>
+    <string name="diagnostics_log_title">진단 로그</string>
+    <string name="close">닫기</string>
+    <string name="copy">복사</string>
+    <string name="share">공유</string>
+    <string name="log_empty">(로그 없음)</string>
+    <string name="log_copied">로그를 복사했습니다</string>
+    <string name="share_log_title">로그 공유</string>
+    <string name="weather_rain_cache">지금 비 옴 (캐시)</string>
+    <string name="weather_no_rain_cache">지금 비 안옴 (캐시)</string>
+    <string name="wind_popup_title">풍향계</string>
+    <string name="compass_popup_title">나침판</string>
+    <string name="wind_from_na">풍향(불어오는 방향): -</string>
+    <string name="wind_from_format">풍향(불어오는 방향): %1$s° (%2$s)</string>
+    <string name="compass_heading_na">방위: -</string>
+    <string name="compass_heading_format">방위: %1$d° (%2$s)</string>
+    <string name="compass_sensor_none">방위: 센서 없음</string>
+    <string name="calibrate_hint">정확도를 위해 휴대폰을 8자(∞)로 천천히 돌려 보정해 주세요.</string>
+    <string name="show_status_icon">상태 아이콘 표시</string>
+
+    <string name="ww_legend">현천코드 : 0~2(맑음), 4(연무), 10(박무), 30(안개), 40~42(비), 50~59(안개비), 60~68(비), 71~76(눈)</string>
+    <string name="ww_loading">현천 확인중…</string>
+    <string name="ww_unavailable">현천 정보없음</string>
+
+    <!-- Provider selection & on-demand location -->
+    <string name="provider_to_open">오픈메타</string>
+    <string name="provider_to_kma">기상청</string>
+    <string name="provider_footer_kma">한국 날씨</string>
+    <string name="provider_footer_open">오픈메타 날씨</string>
+    <string name="kma_as_of_format">기상청 API 요청 기준: %1$s (한국시간)</string>
+    <string name="open_meteo_as_of_format">모델 자료 기준: %1$s (한국시간)</string>
+    <string name="open_meteo_as_of_tz_format">모델 자료 기준: %1$s (%2$s)</string>
+    <string name="open_meteo_failed">Open-Meteo 현재 날씨를 불러오지 못했습니다</string>
+    <string name="press_reconnect">재접속을 누르면 현재 날씨를 조회합니다.</string>
+    <string name="location_consent_badge">앱 실행 중 1회 위치 확인</string>
+    <string name="location_consent_title">현재 위치로 날씨 확인</string>
+    <string name="location_consent_message">• 앱을 사용 중일 때만 현재 대략적인 위치를 1회 확인합니다.\n• 정밀 위치(GPS) 권한이나 백그라운드 위치는 요구하지 않습니다.\n• 행정구역 경계에서는 인접 지역으로 표시될 수 있으며, 원하는 지역은 ‘지역 열기’에서 고정할 수 있습니다.</string>
+    <string name="location_yes">예</string>
+    <string name="location_yes_confirm">위치 확인하기</string>
+    <string name="location_no">취소</string>
+    <string name="gps_off_badge">위치 서비스 꺼짐</string>
+    <string name="gps_off_title">위치 서비스(GPS)를 켜주세요</string>
+    <string name="gps_off_message">현재 위치의 날씨를 확인하려면 휴대폰의 위치(GPS) 설정이 켜져 있어야 합니다.\n설정을 켜거나 ‘지역 열기’에서 직접 지역을 선택할 수 있습니다.</string>
+    <string name="open_location_settings">위치 설정 열기</string>
+    <string name="cancel_action">취소</string>
+    <string name="loading_now">날씨 정보를 불러오는 중…</string>
+    <string name="loading_location">현재 위치 확인 중…</string>
+    <string name="open_wmo_legend">Open-Meteo WMO 코드: 0(맑음), 1~3(구름), 45~48(안개), 51~67(비), 71~86(눈), 95~99(뇌우)</string>
+    <string name="no_location_selected">저장된 위치가 없습니다. 지역 열기 또는 재접속을 이용하세요.</string>
+    <string name="location_select_manual_hint">기기의 위치 설정을 확인하거나 ‘지역 열기’에서 지역을 선택하세요.</string>
+    <string name="location_outside_korea">현재 위치가 대한민국 밖입니다. 기상청 날씨는 ‘지역 열기’에서 국내 지역을 선택하거나 기기 위치를 한국으로 지정하세요.</string>
+    <string name="open_snow">지금 눈 옴</string>
+
+    <!-- Image save / mosaic -->
+    <string name="save_image_option_title">이미지 저장 방식</string>
+    <string name="save_image_option_message">현재 화면을 저장할 방식을 선택하세요.\n모자이크 저장은 상단 위치(지역명) 영역을 가립니다.</string>
+    <string name="save_image_original">원본 저장</string>
+    <string name="save_image_mosaic">모자이크 저장</string>
+    <string name="image_saved_downloads">Downloads에 저장되었습니다</string>
+    <string name="image_saved_mosaic_downloads">위치를 가린 모자이크 이미지가 Downloads에 저장되었습니다</string>
+    <string name="image_save_failed">저장 실패</string>
+    <string name="storage_permission_needed">저장 권한이 필요합니다</string>
+    <string name="screen_not_ready">화면이 아직 준비되지 않았습니다</string>
+    <string name="save_image_first">먼저 이미지를 저장하세요</string>
+    <string name="no_share_app">공유 가능한 앱이 없습니다</string>
+    <string name="share_chooser_title">공유</string>
+
+    <!-- Region picker -->
+    <string name="region_picker_title">지역 열기</string>
+    <string name="region_picker_open_title">지역 열기 · Open-Meteo (CSV)</string>
+    <string name="region_search_hint">지역 검색</string>
+    <string name="region_search_btn">검색</string>
+    <string name="region_close_btn">나가기</string>
+    <string name="region_reset_btn">초기화</string>
+    <string name="region_pin_btn">고정</string>
+    <string name="region_confirm_btn">확인</string>
+    <string name="region_pinned_none">고정: 없음</string>
+    <string name="region_pinned_value">고정: %1$s</string>
+    <string name="region_no_results">검색 결과 없음</string>
+    <string name="region_toast_no_results">검색 결과가 없습니다</string>
+    <string name="region_toast_selected">%1$s 지역으로 변경했습니다</string>
+    <string name="region_toast_pinned">%1$s 지역을 고정했습니다</string>
+    <string name="region_toast_reset">지역 선택을 초기화했습니다. 재접속을 누르면 위치를 확인합니다.</string>
+    <string name="region_csv_error">지역 CSV를 읽을 수 없습니다</string>
+    <string name="region_selected_label">%1$s (선택됨)</string>
+    <string name="region_selected_prefix">선택 지역</string>
+    <string name="region_pinned_prefix">고정 지역</string>
+    <string name="region_saved_fallback">저장된 지역</string>
+    <string name="region_near_current">현재 위치 근처</string>
+    <string name="region_near_previous">이전 위치 근처</string>
+    <string name="region_overseas">현재 위치(해외)</string>
+    <string name="region_country_kr">대한민국 (KR)</string>
+    <string name="region_country_jp">일본 (JP)</string>
+    <string name="region_country_us">미국 (US)</string>
+    <string name="region_country_count_format">%1$,d</string>
+    <string name="region_loading">지역 목록을 불러오는 중…</string>
+    <string name="region_searching">지역 검색 중…</string>
+    <string name="region_select_prompt">아래 국가 목록에서 지역을 선택하세요</string>
+    <string name="region_selected_preview">선택: %1$s</string>
+    <string name="region_toast_pick_first">먼저 목록에서 지역을 선택해 주세요</string>
+    <string name="region_search_hint_multi">지역 검색 (한글 · 日本語 · English)</string>
+    <string name="region_expand_desc">펼치기</string>
+    <string name="region_collapse_desc">접기</string>
+    <string name="region_scroll_sensitivity">스크롤 감도</string>
+    <string name="region_exit_btn">나가기</string>
+    <string name="region_long_name_info_title">지역 이름이 길 수 있습니다.</string>
+    <string name="region_long_name_info_subtitle">전체 이름을 보려면 좌우로 스크롤하세요.</string>
+    <string name="region_scroll_left_desc">왼쪽으로 스크롤</string>
+    <string name="region_scroll_right_desc">오른쪽으로 스크롤</string>
+    <string name="region_open_meteo_subtitle">Open-Meteo (CSV)</string>
+    <string name="region_clear_search_desc">검색어 지우기</string>
+    <string name="kma_overseas_selected">해외 지역(%1$s)에서는 기상청 국내 관측소를 조회할 수 없습니다. 오픈메타 모드를 사용하거나 국내 지역을 선택하세요.</string>
+
+    <!-- Location failure recovery -->
+    <string name="location_failed_badge">위치 확인 실패</string>
+    <string name="location_failed_title">위치를 찾지 못했습니다</string>
+    <string name="location_failed_message">실내·지하 또는 신호가 약해 현재 대략적 위치를 받지 못했습니다.\n다시 시도하거나 ‘지역 열기’에서 원하는 지역을 직접 선택해 주세요.</string>
+    <string name="location_failed_message_with_last">현재 대략적 위치를 새로 받지 못했습니다.\n다시 시도하거나, 이전 위치(%1$s)로 조회하거나, ‘지역 열기’에서 직접 선택할 수 있습니다.</string>
+    <string name="retry_action">다시 시도</string>
+    <string name="use_previous_location">이전 위치로 조회</string>
+
+    <!-- Open-Meteo 24h & 16-day Forecast -->
+    <string name="forecast_24h_button">24시간 예보</string>
+    <string name="forecast_16d_button">16일 예보</string>
+    <string name="hourly_forecast_title">24시간 날씨 예보</string>
+    <string name="daily_forecast_title">16일 날씨 예보</string>
+    <string name="back_content_desc">뒤로 가기</string>
+    <string name="refresh_content_desc">새로고침</string>
+    <string name="forecast_now">지금</string>
+    <string name="forecast_today">오늘</string>
+    <string name="forecast_tomorrow">내일</string>
+    <string name="forecast_loading">예보 데이터를 불러오는 중…</string>
+    <string name="forecast_error_generic">예보 데이터를 불러오지 못했습니다.</string>
+    <string name="forecast_error_no_location">저장된 위치가 없습니다. 먼저 지역을 선택하거나 재접속해 주세요.</string>
+    <string name="forecast_retry">다시 시도</string>
+    <string name="forecast_cache_notice">오프라인 상태 · 마지막 저장 예보 (%1$s)</string>
+    <string name="forecast_updated_at">마지막 갱신: %1$s</string>
+    <string name="forecast_timezone_label">예보 시간대: %1$s</string>
+    <string name="forecast_no_data">--</string>
+    <string name="forecast_no_data_text">데이터 없음</string>
+    <string name="forecast_chart_temp_title">시간별 기온 변화</string>
+    <string name="forecast_daily_range_title">일별 최저 · 최고 기온 분포</string>
+    <string name="forecast_feels_like">체감</string>
+    <string name="forecast_feels_like_value">체감 %1$s</string>
+    <string name="forecast_feels_like_full">체감 온도</string>
+    <string name="forecast_precip_prob">강수 확률</string>
+    <string name="forecast_precip_prob_max">최대 강수 확률</string>
+    <string name="forecast_precip_amount">예상 강수량</string>
+    <string name="forecast_pressure">기압</string>
+    <string name="forecast_humidity">습도</string>
+    <string name="forecast_wind_dir">풍향</string>
+    <string name="forecast_wind_speed">풍속</string>
+    <string name="forecast_wind_max">최대 풍속</string>
+    <string name="forecast_wind_dominant">주요 풍향</string>
+    <string name="forecast_temp_min">최저</string>
+    <string name="forecast_temp_max">최고</string>
+    <string name="forecast_sunrise">일출</string>
+    <string name="forecast_sunset">일몰</string>
+    <string name="forecast_long_term_disclaimer">안내: 16일 장기 예보는 수치예보 모델 기반 자료이므로, 예보 시점이 멀어질수록 실제 날씨와 차이가 발생할 수 있습니다.</string>
+    <string name="forecast_days_available">모델 제공 기간: %1$d일</string>
+
+    <string name="wind_dir_n">북</string>
+    <string name="wind_dir_ne">북동</string>
+    <string name="wind_dir_e">동</string>
+    <string name="wind_dir_se">남동</string>
+    <string name="wind_dir_s">남</string>
+    <string name="wind_dir_sw">남서</string>
+    <string name="wind_dir_w">서</string>
+    <string name="wind_dir_nw">북서</string>
+
+    <string name="wmo_0_clear">맑음</string>
+    <string name="wmo_1_mainly_clear">대체로 맑음</string>
+    <string name="wmo_2_partly_cloudy">구름 조금</string>
+    <string name="wmo_3_overcast">흐림</string>
+    <string name="wmo_45_fog">안개</string>
+    <string name="wmo_51_drizzle">이슬비</string>
+    <string name="wmo_56_freezing_drizzle">어는 이슬비</string>
+    <string name="wmo_61_light_rain">약한 비</string>
+    <string name="wmo_63_rain">비</string>
+    <string name="wmo_65_heavy_rain">강한 비</string>
+    <string name="wmo_66_freezing_rain">어는 비</string>
+    <string name="wmo_71_light_snow">약한 눈</string>
+    <string name="wmo_73_snow">눈</string>
+    <string name="wmo_75_heavy_snow">폭설</string>
+    <string name="wmo_80_rain_showers">소나기</string>
+    <string name="wmo_82_violent_showers">강한 소나기</string>
+    <string name="wmo_85_snow_showers">눈 소나기</string>
+    <string name="wmo_95_thunderstorm">뇌우</string>
+    <string name="wmo_96_thunderstorm_hail">우박 동반 뇌우</string>
+    <string name="wmo_unknown">정보 없음</string>
+
+    <!-- Open-Meteo Air Quality & UV -->
+    <string name="air_quality_button">대기질 정보</string>
+    <string name="air_quality_title">대기질 정보</string>
+    <string name="air_quality_subtitle_format">%1$s · Open-Meteo</string>
+    <string name="air_quality_loading">대기질 및 자외선 정보를 불러오는 중…</string>
+    <string name="air_quality_error_generic">대기질 정보를 불러오지 못했습니다.</string>
+    <string name="air_quality_cache_notice">데이터 조회 실패 · 마지막 저장 정보 (%1$s)</string>
+    <string name="air_quality_as_of_format">%1$s 기준</string>
+    <string name="air_quality_no_data">정보 없음</string>
+
+    <string name="aq_pm10_label">미세먼지</string>
+    <string name="aq_pm25_label">초미세먼지</string>
+    <string name="aq_dust_label">황사 관련 광물성 먼지</string>
+    <string name="aq_uv_label">자외선</string>
+    <string name="aq_ozone_label">오존</string>
+    <string name="aq_us_aqi_label">미국 대기질 지수</string>
+
+    <string name="aq_details_header">상세 대기질 정보</string>
+    <string name="aq_uv_clear_sky_label">맑은 하늘 기준 자외선</string>
+    <string name="aq_co_label">일산화탄소 (CO)</string>
+    <string name="aq_no2_label">이산화질소 (NO₂)</string>
+    <string name="aq_so2_label">이산화황 (SO₂)</string>
+    <string name="aq_eu_aqi_label">유럽 대기질 지수</string>
+    <string name="aq_aod_label">에어로졸 광학 두께</string>
+
+    <string name="aq_unit_ugm3">µg/m³</string>
+    <string name="aq_unit_uv">UV</string>
+    <string name="aq_unit_aqi">AQI</string>
+    <string name="aq_unit_eaqi">EAQI</string>
+    <string name="aq_unit_aod">AOD</string>
+
+    <string name="aq_grade_good">좋음</string>
+    <string name="aq_grade_moderate">보통</string>
+    <string name="aq_grade_poor">나쁨</string>
+    <string name="aq_grade_very_poor">매우 나쁨</string>
+    <string name="aq_pm_ref_sub_format">%1$s (예측 참고)</string>
+
+    <string name="aq_forecast_concentration">예측 농도</string>
+    <string name="aq_forecast_model_value">모델 예측값</string>
+
+    <string name="aq_uv_risk_title">자외선 위험도</string>
+    <string name="aq_uv_now_max_format">현재 %1$s · 오늘 최고 %2$s</string>
+    <string name="aq_uv_today_max_format">오늘 예상 최대 %1$s</string>
+    <string name="aq_uv_low">낮음</string>
+    <string name="aq_uv_moderate">보통</string>
+    <string name="aq_uv_high">높음</string>
+    <string name="aq_uv_very_high">매우 높음</string>
+    <string name="aq_uv_extreme">위험</string>
+
+    <string name="aq_us_aqi_good">좋음</string>
+    <string name="aq_us_aqi_moderate">보통</string>
+    <string name="aq_us_aqi_sensitive">민감군 영향</string>
+    <string name="aq_us_aqi_unhealthy">나쁨</string>
+    <string name="aq_us_aqi_very_unhealthy">매우 나쁨</string>
+    <string name="aq_us_aqi_hazardous">위험</string>
+
+    <string name="aq_eu_aqi_good">좋음</string>
+    <string name="aq_eu_aqi_fair">양호</string>
+    <string name="aq_eu_aqi_moderate">보통</string>
+    <string name="aq_eu_aqi_poor">나쁨</string>
+    <string name="aq_eu_aqi_very_poor">매우 나쁨</string>
+    <string name="aq_eu_aqi_extremely_poor">매우 위험</string>
+
+    <string name="aq_forecast_24h_btn">24시간 예보</string>
+    <string name="aq_forecast_5d_btn">5일 예보</string>
+    <string name="aq_forecast_24h_title">향후 24시간 대기질 예보</string>
+    <string name="aq_forecast_5d_title">5일 대기질 예보 (일별 집계)</string>
+    <string name="aq_forecast_5d_subtitle">대기질 예보는 CAMS 모델 기준으로 최대 5일 내외가 제공되며(날씨 16일 예보와 다름), 누락 시간대는 제외하고 집계합니다.</string>
+    <string name="aq_avg_max_format">평균 %1$s · 최대 %2$s</string>
+    <string name="aq_max_only_format">최대 %1$s</string>
+    <string name="aq_incomplete_day_badge">불완전 데이터 (%1$d/24h)</string>
+    <string name="aq_hours_count_format">%1$d시간 기준</string>
+
+    <string name="aq_dust_disclaimer">• 황사 관련 광물성 먼지(dust)는 수치예보 모델 예측값이며, 이 수치만으로 황사가 발생했다고 단정하지 않습니다. 공식 황사 관측 및 특보는 기상청 발표를 참고하세요.</string>
+    <string name="aq_pm_grade_disclaimer">• 미세먼지·초미세먼지 등급은 현재 예측 농도를 한국 에어코리아 농도 구간에 맞춰 표시한 참고용 등급으로, 공식 일평균 예보 등급 및 대기오염 경보와 다릅니다.</string>
+    <string name="aq_attribution_title">Open-Meteo · Copernicus Atmosphere Monitoring Service (CAMS)</string>
+    <string name="aq_attribution_disclaimer">CAMS ENSEMBLE 모델 기반 예측 데이터이며 실제 관측소 실측 수치가 아닙니다.</string>
+
+    <!-- Main screen compact air quality badges -->
+    <string name="aq_badge_pm10_poor">미세먼지\n나쁨</string>
+    <string name="aq_badge_pm10_very_poor">미세먼지\n매우나쁨</string>
+    <string name="aq_badge_pm25_poor">초미세\n나쁨</string>
+    <string name="aq_badge_pm25_very_poor">초미세\n매우나쁨</string>
+    <string name="aq_badge_dust_notice">황사먼지\n주의</string>
+    <string name="aq_badge_dust_high">황사먼지\n심함</string>
+    <string name="aq_badge_uv_moderate">자외선\n보통</string>
+    <string name="aq_badge_uv_high">자외선\n높음</string>
+    <string name="aq_badge_uv_very_high">자외선\n매우높음</string>
+    <string name="aq_badge_uv_extreme">자외선\n위험</string>
+    <string name="aq_badge_ozone_notice">오존\n주의</string>
+    <string name="aq_badge_ozone_high">오존\n높음</string>
+
+    <!-- Compass spirit level -->
+    <string name="compass_level_ok">수평 (%1$.1f°)</string>
+    <string name="compass_level_tilt">기울기 %1$.1f°</string>
+    <string name="compass_level_na">기울기: -</string>
+
+    <!-- Full-screen Wind & Compass controls -->
+    <string name="wind_compass_screen_title">풍향계 · 나침판</string>
+    <string name="wind_exit_button">나가기</string>
+    <string name="keep_screen_on_enable">유지</string>
+    <string name="keep_screen_on_disable">해제</string>
+    <string name="keep_screen_on_desc_off">화면 꺼짐 방지 켜기</string>
+    <string name="keep_screen_on_desc_on">화면 꺼짐 방지 해제</string>
+</resources>
